@@ -20,7 +20,7 @@
  "legal.suppression": {
   "version": 0,
   "title": "Supprimer votre compte OUVRIO",
-  "body": "## Comment demander la suppression\nDans l'application : Profil → Mon compte → Supprimer mon compte.\nSans accès à l'application : remplissez le formulaire de cette page avec le numéro de téléphone ou l'adresse e-mail de votre compte.\n\n## Ce qui est supprimé\n- Votre nom, votre numéro de téléphone, votre adresse e-mail et votre mot de passe.\n- Votre profil de prestataire, de candidat ou de boutique : il n'est plus visible.\n\n## Ce qui est conservé\n- Les traces des paiements et des mouvements de crédits, conservées sans votre nom pendant la durée exigée par la loi (obligations comptables).\n\n## Délai\nLa demande est traitée par l'équipe OUVRIO sous 30 jours au plus. Une confirmation vous est envoyée.",
+  "body": "## Comment demander la suppression\nDans l'application : Compte → Supprimer mon compte.\nSans accès à l'application : remplissez le formulaire de cette page avec le numéro de téléphone ou l'adresse e-mail de votre compte.\n\n## Ce qui est supprimé\n- Votre nom, votre numéro de téléphone, votre adresse e-mail et votre mot de passe.\n- Votre profil de prestataire, de candidat ou de boutique : il n'est plus visible.\n\n## Ce qui est conservé\n- Les traces des paiements et des mouvements de crédits, conservées sans votre nom pendant la durée exigée par la loi (obligations comptables).\n\n## Délai\nLa demande est traitée par l'équipe OUVRIO sous 30 jours au plus. Une confirmation vous est envoyée.",
   "date": null
  }
 }
