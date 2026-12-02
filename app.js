@@ -9,7 +9,7 @@
     whatsapp: '2250556032123', // numéro officiel d'assistance (+225 05 56 03 21 23), format international sans « + »
     whatsappText: 'Bonjour, je découvre OUVRIO depuis la plateforme web et j’ai besoin d’assistance.',
     email: 'myouvrio@gmail.com',
-    legal: 'https://ouvrio-app-api.onrender.com',
+    legal: '', // pages légales sur le portail lui-même (confidentialite/, conditions/, mentions-legales/, suppression-compte/)
     sha: '73:F8:A2:3E:C8:D7:B7:50:DC:BD:03:E8:C8:ED:72:50:85:32:39:84:8C:37:61:0D:3D:6A:B7:FF:E0:B4:1F:1B',
   };
 
@@ -94,7 +94,8 @@
       '<button class="btn ' + (kind === 'pro' ? 'b-w' : 'b-cta') + '" data-gate="' + (kind === 'pro' ? 'prestataire' : 'boutique') + '">' + (kind === 'pro' ? 'Créer mon espace prestataire' : 'Devenir partenaire') + '</button></div>';
   }
   function foot() {
-    return '<div class="foot">OUVRIO · Version web de découverte<br><a href="' + CONFIG.legal + '/conditions" rel="noopener">Conditions</a><a href="' + CONFIG.legal + '/confidentialite" rel="noopener">Confidentialité</a><a href="' + CONFIG.legal + '/suppression-compte" rel="noopener">Supprimer un compte</a><a href="#/installer">Installer l’application</a></div>';
+    // Pages légales du portail (copies des textes de l'administration, mises à jour automatiquement) : voir outils/pages-legales.mjs
+    return '<div class="foot">OUVRIO · Version web de découverte<br><a href="' + CONFIG.legal + 'conditions/">Conditions d’utilisation</a><a href="' + CONFIG.legal + 'confidentialite/">Confidentialité</a><a href="' + CONFIG.legal + 'mentions-legales/">Mentions légales</a><a href="' + CONFIG.legal + 'suppression-compte/">Supprimer mon compte</a><a href="#/installer">Installer l’application</a></div>';
   }
   var HOW = [
     ['Choisissez un service', 'Plomberie, électricité, coiffure, ménage… plus de ' + 10 + ' métiers.'],

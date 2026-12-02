@@ -1,6 +1,9 @@
 # Met à jour l'instantané des données PUBLIQUES d'OUVRIO (catégories, boutiques, produits) affiché par la version web de
 # découverte. Aucun secret : seules les adresses publiques de l'API sont lues. Les coordonnées sont retirées et un
 # contrôle de sécurité arrête la mise à jour si une donnée sensible apparaissait.
+# Met aussi à jour les 4 PAGES LÉGALES du portail (confidentialite/, conditions/, mentions-legales/, suppression-compte/)
+# à partir des textes enregistrés dans l'administration OUVRIO (source unique). Les deux mises à jour sont indépendantes :
+# l'échec de l'une ne bloque pas l'autre, et rien de partiel n'est publié.
 name: Instantané des données publiques
 on:
   schedule:
@@ -8,7 +11,7 @@ on:
   workflow_dispatch:
   push:
     branches: [main]
-    paths: ['outils/instantane.mjs', '.github/workflows/instantane.yml']
+    paths: ['outils/instantane.mjs', 'outils/pages-legales.mjs', '.github/workflows/instantane.yml']
 permissions:
   contents: write
 concurrency:
@@ -23,11 +26,28 @@ jobs:
       - uses: actions/setup-node@v5
         with:
           node-version: '22'
+      - name: Pages légales (textes de l'administration OUVRIO)
+        id: legal
+        continue-on-error: true
+        run: node outils/pages-legales.mjs
       - name: Lire les données publiques d'OUVRIO
+        id: snap
+        continue-on-error: true
         run: node outils/instantane.mjs
       - name: Publier si quelque chose a changé
+        if: always()
+        env:
+          LEGAL: ${{ steps.legal.outcome }}
+          SNAP: ${{ steps.snap.outcome }}
         run: |
-          git add -A donnees
-          if git diff --cached --quiet; then echo "Aucun changement."; exit 0; fi
-          git -c user.name="OUVRIO (instantané)" -c user.email="41898282+github-actions[bot]@users.noreply.github.com" commit -q -m "Instantané des données publiques"
-          git push
+          # Pages légales : un échec garde les pages déjà en ligne (le script ne remplace une page que si son texte a été lu).
+          git add -A confidentialite conditions mentions-legales suppression-compte sitemap.xml donnees/pages-legales.json 2>/dev/null || true
+          # Instantané : publié seulement s'il est complet (sinon l'ancien est remis tel quel).
+          if [ "$SNAP" = success ]; then git add -A donnees; else git checkout -- donnees/img donnees/catalogue.json 2>/dev/null || true; git clean -fdq donnees/img || true; fi
+          if git diff --cached --quiet; then echo "Aucun changement."; else
+            git -c user.name="OUVRIO (instantané)" -c user.email="41898282+github-actions[bot]@users.noreply.github.com" commit -q -m "Instantané des données publiques et pages légales"
+            git push
+          fi
+          if [ "$LEGAL" != success ]; then echo "::error::Pages légales : mise à jour impossible (voir l'étape « Pages légales »). Les pages déjà en ligne restent affichées."; fi
+          if [ "$SNAP" != success ]; then echo "::error::Instantané : mise à jour impossible (voir l'étape « Lire les données publiques »)."; fi
+          [ "$LEGAL" = success ] && [ "$SNAP" = success ]
