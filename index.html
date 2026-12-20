@@ -3,26 +3,26 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
-<title>OUVRIO — Tous les services dont vous avez besoin, au même endroit</title>
-<meta name="description" content="Plombier, électricien, ménage, coiffure, nounou, chauffeur… Avec OUVRIO, trouvez facilement les professionnels dont vous avez besoin. Application gratuite sur Google Play.">
+<title>OUVRIO — Trouvez le bon professionnel, sans chercher partout</title>
+<meta name="description" content="Plombiers, électriciens, nounous, chauffeurs, coiffeurs… Une seule application pour trouver le bon professionnel. Professionnels : présentez vos services. Gratuit sur Google Play.">
 <meta name="theme-color" content="#0B2447">
 <meta name="robots" content="index, follow">
 <link rel="canonical" href="https://telecharger.myouvrio.com/">
 <meta property="og:type" content="website">
 <meta property="og:site_name" content="OUVRIO">
 <meta property="og:locale" content="fr_FR">
-<meta property="og:title" content="OUVRIO — Tous les services dont vous avez besoin, au même endroit">
-<meta property="og:description" content="Plombier, électricien, ménage, coiffure, nounou, chauffeur… Téléchargez gratuitement OUVRIO sur Google Play.">
+<meta property="og:title" content="OUVRIO — Trouvez le bon professionnel, sans chercher partout">
+<meta property="og:description" content="Plombiers, électriciens, nounous, chauffeurs… Une seule application. Gratuite sur Google Play.">
 <meta property="og:image" content="https://telecharger.myouvrio.com/partage.jpg">
 <meta property="og:image:alt" content="OUVRIO, l'application des services du quotidien">
 <meta property="og:url" content="https://telecharger.myouvrio.com/">
 <meta name="twitter:card" content="summary_large_image">
-<meta name="twitter:title" content="OUVRIO — Tous les services dont vous avez besoin, au même endroit">
-<meta name="twitter:description" content="Téléchargez gratuitement OUVRIO sur Google Play.">
+<meta name="twitter:title" content="OUVRIO — Trouvez le bon professionnel, sans chercher partout">
+<meta name="twitter:description" content="Une seule application pour tous vos besoins. Gratuite sur Google Play.">
 <meta name="twitter:image" content="https://telecharger.myouvrio.com/partage.jpg">
 <link rel="icon" href="icone-192.png">
 <link rel="apple-touch-icon" href="icone-192.png">
-<link rel="preload" href="visuels/h-plomberie.webp" as="image" type="image/webp">
+<link rel="preload" href="visuels/app-accueil.webp" as="image" type="image/webp">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@500;700;800&display=swap">
@@ -33,105 +33,150 @@
 :root{
   --navy:#0B2447;--navy2:#071A33;--navy3:#14335F;--ink:#0B2447;
   --orange:#F26A10;--cta:#D95700;--cta2:#BF4C00;--peach:#FFF1E6;--peach2:#FDE2CC;
-  --green:#12A06E;--green2:#0B7A55;--mint:#E7F7F0;--mint2:#CDEFE1;
+  --green:#12A06E;--green2:#0B7A55;--green3:#5FE0AE;--mint:#E7F7F0;--mint2:#CDEFE1;
   --muted:#56617A;--line:#E4E9F1;--soft:#F5F7FB;--soft2:#EEF2F8;
   --r:22px;--safe:env(safe-area-inset-bottom,0px);--ease:cubic-bezier(.22,.8,.2,1)
 }
 *{box-sizing:border-box;-webkit-tap-highlight-color:transparent}
-html{scroll-behavior:smooth;scroll-padding-top:76px}
+html{scroll-behavior:smooth;scroll-padding-top:74px}
 body{margin:0;font-family:"Plus Jakarta Sans",system-ui,-apple-system,"Segoe UI",Roboto,Arial,sans-serif;color:var(--ink);background:#fff;line-height:1.55;font-weight:500;-webkit-font-smoothing:antialiased;overflow-x:hidden}
 img,svg{display:block;max-width:100%}
 img{height:auto}
 a{color:inherit;text-decoration:none}
-h1,h2,h3,h4{margin:0;line-height:1.14;letter-spacing:-.022em;font-weight:800}
+h1,h2,h3,h4{margin:0;line-height:1.12;letter-spacing:-.022em;font-weight:800}
 p{margin:0}
+ul{margin:0;padding:0;list-style:none}
 .wrap{width:100%;max-width:1160px;margin:0 auto;padding:0 20px}
 :focus-visible{outline:3px solid var(--orange);outline-offset:3px;border-radius:8px}
 
-/* ---------- En-tête fixe ---------- */
-.top{position:fixed;inset:0 0 auto;z-index:50;background:rgba(255,255,255,.86);backdrop-filter:saturate(1.5) blur(14px);-webkit-backdrop-filter:saturate(1.5) blur(14px);border-bottom:1px solid transparent;transition:border-color .25s,box-shadow .25s}
+/* ---------- En-tête ---------- */
+.top{position:fixed;inset:0 0 auto;z-index:50;background:rgba(255,255,255,.9);backdrop-filter:saturate(1.5) blur(14px);-webkit-backdrop-filter:saturate(1.5) blur(14px);border-bottom:1px solid transparent;transition:border-color .25s,box-shadow .25s}
 .top.s{border-bottom-color:var(--line);box-shadow:0 6px 24px rgba(11,36,71,.06)}
-.top .wrap{display:flex;align-items:center;gap:10px;height:66px}
-.brand{display:flex;align-items:center;flex:none}
-.brand img{height:34px;width:auto}
-.nav{display:none;gap:4px;margin-left:auto}
-.nav a{padding:9px 14px;border-radius:99px;font-weight:700;font-size:14.5px;color:#33415E;transition:background .2s,color .2s}
-.nav a:hover{background:var(--soft2);color:var(--navy)}
-.install{margin-left:auto;display:inline-flex;align-items:center;gap:8px;height:42px;padding:0 16px;border-radius:99px;background:var(--cta);color:#fff;font-weight:800;font-size:14px;box-shadow:0 6px 16px rgba(217,87,0,.28);transition:background .2s,transform .15s}
+.top .wrap{display:flex;align-items:center;gap:10px;height:64px}
+.brand img{height:33px;width:auto}
+.nav{display:none;gap:2px;margin-left:auto}
+.nav a{padding:9px 14px;border-radius:99px;font-weight:700;font-size:14.5px;color:#33415E;transition:background .2s}
+.nav a:hover{background:var(--soft2)}
+.install{margin-left:auto;display:inline-flex;align-items:center;gap:8px;height:42px;padding:0 17px;border-radius:99px;background:var(--cta);color:#fff;font-weight:800;font-size:14px;box-shadow:0 6px 16px rgba(217,87,0,.28);transition:background .2s,transform .15s}
 .install:hover{background:var(--cta2)}.install:active{transform:scale(.97)}
 .install svg{width:17px;height:17px}
-.menu-b{display:flex;align-items:center;justify-content:center;width:42px;height:42px;border-radius:12px;border:1px solid var(--line);background:#fff;color:var(--navy);cursor:pointer;flex:none;padding:0}
-.menu-b svg{width:20px;height:20px}
-.menu{position:absolute;left:12px;right:12px;top:72px;background:#fff;border:1px solid var(--line);border-radius:18px;box-shadow:0 20px 40px rgba(11,36,71,.14);padding:8px;display:grid;opacity:0;transform:translateY(-8px);pointer-events:none;visibility:hidden;transition:opacity .2s,transform .2s var(--ease),visibility .2s}
-.menu.on{opacity:1;transform:none;pointer-events:auto;visibility:visible}
-.menu a{padding:13px 14px;border-radius:12px;font-weight:700;font-size:15.5px}
-.menu a:active,.menu a:hover{background:var(--soft)}
 
 /* ---------- Boutons ---------- */
-.btn{position:relative;display:inline-flex;align-items:center;justify-content:center;gap:12px;min-height:60px;padding:14px 24px;border-radius:16px;font-weight:800;font-size:15.5px;letter-spacing:.02em;text-align:center;line-height:1.2;transition:transform .15s,background .2s,box-shadow .2s,border-color .2s;overflow:hidden;width:100%}
+.btn{position:relative;display:flex;align-items:center;justify-content:center;gap:12px;width:100%;min-height:60px;padding:14px 20px;border-radius:16px;font-weight:800;font-size:15.5px;letter-spacing:.02em;text-align:center;line-height:1.2;transition:transform .15s,background .2s,box-shadow .2s;overflow:hidden}
 .btn svg{width:24px;height:24px;flex:none}
 .btn:active{transform:scale(.98)}
-.b-or{background:var(--cta);color:#fff;box-shadow:0 12px 26px rgba(217,87,0,.32),inset 0 -2px 0 rgba(0,0,0,.12)}
-.b-or:hover{background:var(--cta2);box-shadow:0 14px 30px rgba(217,87,0,.38)}
+.b-or{background:var(--cta);color:#fff;box-shadow:0 12px 26px rgba(217,87,0,.34),inset 0 -2px 0 rgba(0,0,0,.12)}
+.b-or:hover{background:var(--cta2)}
 .b-or:after{content:"";position:absolute;top:0;left:-70%;width:45%;height:100%;background:linear-gradient(100deg,transparent,rgba(255,255,255,.3),transparent);transform:skewX(-20deg);animation:shine 5s ease-in-out 1.5s infinite}
 @keyframes shine{0%,72%{left:-70%}100%{left:135%}}
-.b-ln{background:#fff;color:var(--navy);border:1.5px solid #D5DDE9}
-.b-ln:hover{border-color:var(--navy)}
-.btn small{display:block;font-size:11.5px;font-weight:700;opacity:.9;letter-spacing:.06em;margin-top:2px}
-.btn .t{text-align:left}
 
-/* ---------- Animations de révélation ---------- */
+/* Badge « Disponible sur Google Play » */
+.gp{display:inline-flex;align-items:center;gap:10px;height:52px;padding:0 18px 0 13px;border-radius:11px;background:#000;color:#fff;border:1px solid #A6A6A6;transition:transform .15s}
+.gp:active{transform:scale(.98)}
+.gp svg{width:27px;height:29px}
+.gp span{display:block;text-align:left;font-size:10.5px;font-weight:600;letter-spacing:.06em;line-height:1.15;font-family:Roboto,"Plus Jakarta Sans",Arial,sans-serif}
+.gp b{display:block;font-size:20px;letter-spacing:-.01em;font-weight:700;margin-top:1px}
+
+/* ---------- Animations ---------- */
 .rv{opacity:0;transform:translateY(22px);transition:opacity .7s var(--ease),transform .7s var(--ease);transition-delay:var(--d,0s)}
 .rv.in{opacity:1;transform:none}
-.rv-img{opacity:0;transform:translateY(28px) scale(.985);transition:opacity .9s var(--ease),transform .9s var(--ease);transition-delay:var(--d,0s)}
+.rv-img{opacity:0;transform:translateY(30px) scale(.985);transition:opacity .9s var(--ease),transform .9s var(--ease);transition-delay:var(--d,0s)}
 .rv-img.in{opacity:1;transform:none}
 .load{animation:up .9s var(--ease) both;animation-delay:var(--d,0s)}
 @keyframes up{from{opacity:0;transform:translateY(20px)}to{opacity:1;transform:none}}
 
-/* ---------- Héros ---------- */
-.hero{position:relative;padding:104px 0 56px;overflow:hidden;background:linear-gradient(180deg,#fff 0%,#FBFCFE 100%)}
-.hero:before{content:"";position:absolute;width:620px;height:620px;right:-260px;top:-180px;border-radius:50%;background:radial-gradient(circle,rgba(242,106,16,.16),rgba(242,106,16,0) 65%);pointer-events:none}
-.hero:after{content:"";position:absolute;width:520px;height:520px;left:-260px;bottom:-200px;border-radius:50%;background:radial-gradient(circle,rgba(18,160,110,.11),rgba(18,160,110,0) 65%);pointer-events:none}
-.hero .wrap{position:relative;z-index:1;display:grid;gap:40px}
-.eyebrow{display:inline-flex;align-items:center;gap:9px;padding:7px 14px 7px 8px;border-radius:99px;background:#fff;border:1px solid var(--line);box-shadow:0 4px 14px rgba(11,36,71,.06);font-weight:700;font-size:13px;color:#33415E}
-.eyebrow b{display:inline-flex;align-items:center;gap:6px;padding:4px 10px;border-radius:99px;background:var(--mint);color:var(--green2);font-size:12px;flex:none}
-.eyebrow b i{width:7px;height:7px;border-radius:50%;background:var(--green);animation:ping 2.2s infinite}
-@keyframes ping{0%{box-shadow:0 0 0 0 rgba(18,160,110,.5)}70%,100%{box-shadow:0 0 0 7px rgba(18,160,110,0)}}
-.hero h1{font-size:clamp(33px,9vw,60px);margin:20px 0 18px;max-width:640px}
-.hero h1 em{font-style:normal;color:var(--orange);background:linear-gradient(transparent 78%,rgba(242,106,16,.18) 78%,rgba(242,106,16,.18) 94%,transparent 94%)}
-.lead{font-size:17px;color:var(--muted);max-width:560px}
-.ctas{display:grid;gap:12px;margin-top:28px;max-width:470px}
-.chips{display:flex;flex-wrap:wrap;gap:8px 16px;margin-top:20px;font-size:13.5px;font-weight:700;color:#33415E}
-.chips span{display:inline-flex;align-items:center;gap:6px}
-.chips svg{width:17px;height:17px;color:var(--green)}
+/* ---------- Héros (bloc bleu nuit arrondi) ---------- */
+.hero{padding:74px 10px 0}
+.panel{position:relative;max-width:1240px;margin:0 auto;border-radius:30px;overflow:hidden;color:#fff;
+  background:radial-gradient(70% 55% at 100% 0%,rgba(242,106,16,.38),rgba(242,106,16,0) 62%),radial-gradient(60% 50% at 0% 100%,rgba(18,160,110,.30),rgba(18,160,110,0) 62%),linear-gradient(160deg,var(--navy3) 0%,var(--navy) 45%,var(--navy2) 100%)}
+.panel:before,.panel:after{content:"";position:absolute;border-radius:50%;border:1px solid rgba(255,255,255,.07);pointer-events:none}
+.panel:before{width:560px;height:560px;right:-200px;top:-160px}
+.panel:after{width:820px;height:820px;right:-330px;top:-290px}
+.panel .grid{position:relative;z-index:1;display:grid;gap:34px;padding:34px 20px 0;max-width:1160px;margin:0 auto}
+.eyebrow{display:inline-flex;align-items:center;gap:8px;padding:6px 13px 6px 7px;border-radius:99px;background:rgba(255,255,255,.08);border:1px solid rgba(255,255,255,.14);font-weight:700;font-size:12.5px;color:#DCE5F2}
+.eyebrow b{display:inline-flex;align-items:center;gap:6px;padding:3px 9px;border-radius:99px;background:rgba(18,160,110,.22);color:var(--green3);font-size:11.5px}
+.eyebrow b i{width:7px;height:7px;border-radius:50%;background:var(--green3);animation:ping 2.2s infinite}
+@keyframes ping{0%{box-shadow:0 0 0 0 rgba(95,224,174,.55)}70%,100%{box-shadow:0 0 0 7px rgba(95,224,174,0)}}
+.hero h1{font-size:clamp(32px,8.6vw,58px);margin:18px 0 14px;max-width:620px}
+.hero h1 em{font-style:normal;color:#FF8A3D}
+.sub{font-size:17px;color:#C9D4E6;max-width:540px}
+.sub b{color:#fff;font-weight:700}
+.hero .act{display:grid;gap:14px;margin-top:24px;max-width:440px}
+.hero .gpw{display:flex;align-items:center;gap:12px;flex-wrap:wrap}
+.hero .gpw small{color:#9FB0CA;font-size:12.5px;font-weight:600;line-height:1.35}
+.trustline{display:flex;flex-wrap:wrap;gap:8px 16px;margin-top:20px;font-size:13px;font-weight:700;color:#DCE5F2}
+.trustline span{display:inline-flex;align-items:center;gap:6px}
+.trustline svg{width:16px;height:16px;color:var(--green3)}
+.pro-hint{margin-top:18px;display:inline-flex;align-items:center;gap:8px;font-size:14px;font-weight:700;color:#FFB37A;border-bottom:1.5px solid rgba(255,179,122,.4);padding-bottom:2px}
+.pro-hint svg{width:16px;height:16px}
 
-/* Composition visuelle */
-.comp{position:relative;max-width:540px;width:100%;margin:0 auto;padding:10px 6px 28px;isolation:isolate}
-.mosaic{display:grid;grid-template-columns:1fr 1fr;gap:12px}
-.mosaic .col{display:grid;gap:12px;align-content:start}
-.mosaic .col:last-child{margin-top:34px}
-.ph{border-radius:20px;overflow:hidden;background:var(--soft2);box-shadow:0 18px 40px rgba(11,36,71,.16)}
-.ph img{width:100%;height:100%;object-fit:cover}
-.ph.p{aspect-ratio:4/5}.ph.l{aspect-ratio:5/4}
-.deco1{position:absolute;width:120px;height:120px;border-radius:32px;background:var(--orange);opacity:.9;right:-10px;top:-6px;transform:rotate(14deg);z-index:-1}
-.deco2{position:absolute;width:150px;height:150px;border-radius:50%;border:16px solid var(--mint2);left:-34px;bottom:4px;z-index:-1}
-.dots{position:absolute;right:28%;bottom:-2px;width:90px;height:56px;background-image:radial-gradient(var(--navy) 1.6px,transparent 1.6px);background-size:12px 12px;opacity:.18;z-index:-1}
-.fc{position:absolute;display:flex;align-items:center;gap:10px;padding:10px 14px 10px 10px;border-radius:16px;background:rgba(255,255,255,.97);box-shadow:0 14px 34px rgba(11,36,71,.18);font-weight:800;font-size:13px;line-height:1.25;max-width:215px;color:var(--navy);animation:float 6s ease-in-out infinite}
-.fc .ic{width:36px;height:36px;border-radius:11px;display:flex;align-items:center;justify-content:center;flex:none}
-.fc .ic svg{width:19px;height:19px}
-.fc1{left:-4px;top:38%}.fc2{right:-4px;top:2%;animation-delay:-2s}.fc3{right:4%;bottom:0;animation-delay:-4s}
-@keyframes float{50%{transform:translateY(-7px)}}
+/* Mockup de téléphone */
+.stage{position:relative;display:flex;justify-content:center;padding-top:6px}
+.phone{position:relative;width:260px;aspect-ratio:9/19.2;border-radius:42px;padding:9px;background:linear-gradient(145deg,#2A3240,#0A0F18);box-shadow:0 40px 80px rgba(0,0,0,.45),inset 0 0 0 1.5px rgba(255,255,255,.12)}
+.phone:before{content:"";position:absolute;top:17px;left:50%;width:62px;height:17px;border-radius:12px;background:#05080D;transform:translateX(-50%);z-index:2}
+.phone .scr{width:100%;height:100%;border-radius:34px;overflow:hidden;background:#fff}
+.phone .scr img{width:100%;height:100%;object-fit:cover;object-position:top}
+.hero .phone{margin-bottom:-110px}
+.fc{position:absolute;z-index:3;display:flex;align-items:center;gap:9px;padding:9px 13px 9px 9px;border-radius:15px;background:rgba(255,255,255,.97);box-shadow:0 14px 34px rgba(0,0,0,.25);font-weight:800;font-size:12.5px;line-height:1.25;color:var(--navy);max-width:190px;animation:float 6s ease-in-out infinite}
+.fc .ic{width:34px;height:34px;border-radius:10px;display:flex;align-items:center;justify-content:center;flex:none}
+.fc .ic svg{width:18px;height:18px}
 .ic.g{background:var(--mint);color:var(--green2)}.ic.o{background:var(--peach);color:var(--cta)}.ic.n{background:var(--soft2);color:var(--navy)}
+.hero .fc1{left:max(0px,calc(50% - 205px));top:22%}
+.hero .fc2{right:max(0px,calc(50% - 205px));top:48%;animation-delay:-3s}
+@keyframes float{50%{transform:translateY(-7px)}}
+.hero-gap{height:44px}
 
 /* ---------- Sections ---------- */
-section{position:relative;padding:72px 0}
+section{position:relative;padding:70px 0}
 .kick{display:inline-flex;align-items:center;gap:8px;font-size:12.5px;font-weight:800;letter-spacing:.14em;text-transform:uppercase;color:var(--cta)}
 .kick:before{content:"";width:22px;height:2px;border-radius:2px;background:currentColor}
 .kick.g{color:var(--green2)}
-.sh{max-width:680px;margin-bottom:34px}
+.sh{max-width:680px;margin-bottom:32px}
 .sh h2{font-size:clamp(27px,7vw,44px);margin:12px 0 12px}
 .sh p{color:var(--muted);font-size:16.5px}
 .sh.c{text-align:center;margin-left:auto;margin-right:auto}.sh.c .kick{justify-content:center}
+
+/* Deux parcours */
+.paths{display:grid;gap:16px}
+.path{border-radius:28px;overflow:hidden;display:flex;flex-direction:column}
+.path .pic{position:relative;aspect-ratio:16/8;overflow:hidden}
+.path .pic img{width:100%;height:100%;object-fit:cover}
+.path .pic span{position:absolute;left:16px;top:16px;padding:6px 12px;border-radius:99px;font-size:12px;font-weight:800;letter-spacing:.04em}
+.path .bd{padding:24px 22px 24px;display:flex;flex-direction:column;flex:1}
+.path h3{font-size:24px;margin-bottom:8px}
+.path .lead{font-size:15.5px;margin-bottom:18px}
+.path ul{display:grid;gap:11px;margin-bottom:24px}
+.path li{display:flex;gap:11px;font-size:15px;font-weight:600;line-height:1.4}
+.path li svg{flex:none;width:22px;height:22px;margin-top:-1px}
+.path .btn{margin-top:auto}
+.p-cl{background:#fff;border:1px solid var(--line);box-shadow:0 14px 40px rgba(11,36,71,.07)}
+.p-cl .pic span{background:#fff;color:var(--navy)}
+.p-cl .lead{color:var(--muted)}
+.p-cl li svg{color:var(--green)}
+.p-pr{background:radial-gradient(90% 60% at 100% 0%,rgba(242,106,16,.30),rgba(242,106,16,0) 60%),linear-gradient(160deg,var(--navy3),var(--navy2));color:#fff;box-shadow:0 18px 44px rgba(11,36,71,.25)}
+.p-pr .pic span{background:var(--orange);color:#fff}
+.p-pr .lead{color:#C9D4E6}
+.p-pr li svg{color:var(--green3)}
+.note{margin-top:14px;font-size:12.5px;color:#9FB0CA;line-height:1.45}
+
+/* Aperçu de l'application */
+.app{background:linear-gradient(180deg,var(--soft) 0%,#fff 100%);overflow:hidden}
+.showcase{display:grid;gap:36px;align-items:center}
+.showcase>*{min-width:0}
+.phones{position:relative;display:flex;justify-content:center;align-items:flex-end;min-height:520px;padding:10px 0 30px}
+.phones .phone{width:220px;flex:none}
+.phones .p1{transform:rotate(-5deg) translateX(18px);z-index:1}
+.phones .p2{transform:rotate(5deg) translate(-18px,26px);z-index:2}
+.phones .crd{position:absolute;z-index:3;width:210px;right:max(0px,calc(50% - 230px));bottom:0;border-radius:18px;overflow:hidden;box-shadow:0 22px 44px rgba(11,36,71,.28);border:3px solid #fff}
+.phones .crd img{width:100%}
+.phones .lbl{position:absolute;z-index:4;padding:6px 11px;border-radius:99px;background:#fff;font-size:12px;font-weight:800;color:var(--navy);box-shadow:0 8px 20px rgba(11,36,71,.15)}
+.feats{display:grid;gap:12px}
+.feat{display:flex;gap:14px;padding:16px;border-radius:18px;background:#fff;border:1px solid var(--line)}
+.feat .ic{width:44px;height:44px;border-radius:13px;display:flex;align-items:center;justify-content:center;flex:none}
+.feat .ic svg{width:22px;height:22px}
+.feat h3{font-size:16px;margin-bottom:3px}
+.feat p{color:var(--muted);font-size:14.5px;line-height:1.45}
+.app .btn{margin-top:22px;max-width:440px}
 
 /* Galerie de métiers (non cliquable) */
 .gal{display:grid;grid-template-columns:repeat(2,1fr);gap:12px}
@@ -141,7 +186,7 @@ section{position:relative;padding:72px 0}
 .job figcaption{position:absolute;left:14px;right:14px;bottom:13px;z-index:1}
 .job h3{font-size:16px;letter-spacing:-.01em}
 .job p{font-size:12.5px;font-weight:600;opacity:.88;margin-top:3px;line-height:1.35}
-.job .tag{position:absolute;top:12px;left:12px;z-index:1;padding:4px 9px;border-radius:99px;background:rgba(255,255,255,.92);color:var(--navy);font-size:11px;font-weight:800;letter-spacing:.02em}
+.job .tag{position:absolute;top:12px;left:12px;z-index:1;padding:4px 9px;border-radius:99px;background:rgba(255,255,255,.92);color:var(--navy);font-size:11px;font-weight:800}
 .job.ill{background:radial-gradient(120% 90% at 80% 0%,#1D4479 0%,var(--navy) 55%,var(--navy2) 100%)}
 .job.ill img{object-fit:contain;padding:8% 6% 30%}
 .job.ill:before{content:"";position:absolute;width:70%;aspect-ratio:1;border-radius:50%;left:15%;top:4%;background:radial-gradient(circle,rgba(242,106,16,.38),rgba(242,106,16,0) 70%);z-index:0}
@@ -150,55 +195,25 @@ section{position:relative;padding:72px 0}
 .gal-note b{color:var(--navy)}
 
 /* Étapes */
-.how{background:linear-gradient(180deg,var(--soft) 0%,#fff 100%)}
-.steps{display:grid;gap:18px}
-.step{position:relative;border-radius:26px;background:#fff;border:1px solid var(--line);padding:22px 22px 26px;box-shadow:0 10px 30px rgba(11,36,71,.05);overflow:hidden}
-.step .art{position:relative;height:250px;border-radius:20px;margin-bottom:22px;display:flex;align-items:flex-end;justify-content:center;overflow:hidden}
-.step:nth-child(1) .art{background:linear-gradient(160deg,var(--peach) 0%,#FFE3CF 100%)}
-.step:nth-child(2) .art{background:linear-gradient(160deg,#EAF0F8 0%,#DCE6F3 100%)}
-.step:nth-child(3) .art{background:linear-gradient(160deg,var(--mint) 0%,#D6F1E5 100%)}
-.step .art svg{width:auto;height:228px}
-.num{display:inline-flex;align-items:center;gap:8px;font-size:12.5px;font-weight:800;letter-spacing:.12em;text-transform:uppercase;color:var(--cta)}
-.num b{width:30px;height:30px;border-radius:10px;background:var(--navy);color:#fff;display:inline-flex;align-items:center;justify-content:center;font-size:14px;letter-spacing:0}
-.step h3{font-size:21px;margin:12px 0 8px}
+.steps{display:grid;gap:14px}
+.step{display:flex;gap:16px;align-items:flex-start;padding:20px;border-radius:22px;background:#fff;border:1px solid var(--line);box-shadow:0 10px 30px rgba(11,36,71,.04)}
+.step .n{flex:none;width:46px;height:46px;border-radius:14px;display:flex;align-items:center;justify-content:center;font-weight:800;font-size:18px;color:#fff}
+.step:nth-child(1) .n{background:var(--orange)}.step:nth-child(2) .n{background:var(--navy)}.step:nth-child(3) .n{background:var(--green)}
+.step h3{font-size:17.5px;margin-bottom:4px}
 .step p{color:var(--muted);font-size:15px}
 
-/* Avantages */
-.advs{display:grid;gap:14px}
-.adv{position:relative;padding:24px;border-radius:var(--r);background:#fff;border:1px solid var(--line);transition:transform .3s var(--ease),box-shadow .3s,border-color .3s}
-.adv:hover{transform:translateY(-3px);box-shadow:0 18px 36px rgba(11,36,71,.08);border-color:#D4DEEA}
-.adv .ic{width:50px;height:50px;border-radius:15px;display:flex;align-items:center;justify-content:center;margin-bottom:16px}
-.adv .ic svg{width:24px;height:24px}
-.adv h3{font-size:17.5px;margin-bottom:7px}
-.adv p{color:var(--muted);font-size:15px}
-
-/* Professionnels */
-.pro{border-radius:32px;background:radial-gradient(90% 70% at 100% 0%,rgba(242,106,16,.32),rgba(242,106,16,0) 60%),radial-gradient(70% 60% at 0% 100%,rgba(18,160,110,.22),rgba(18,160,110,0) 60%),linear-gradient(150deg,var(--navy3),var(--navy2));color:#fff;padding:34px 22px;display:grid;gap:34px;overflow:hidden}
-.pro .kick{color:#FFB37A}
-.pro h2{font-size:clamp(26px,6.6vw,40px);margin:12px 0 14px}
-.pro p.t{color:#C9D4E6;font-size:16px}
-.pro ul{list-style:none;padding:0;margin:20px 0 26px;display:flex;flex-wrap:wrap;gap:8px}
-.pro li{padding:7px 12px;border-radius:99px;background:rgba(255,255,255,.08);border:1px solid rgba(255,255,255,.14);font-size:13px;font-weight:700}
-.pro .btn{max-width:420px}
-.pro-art{position:relative;max-width:460px;width:100%;margin:0 auto;padding:0 0 46px}
-.pro-art .main{border-radius:24px;overflow:hidden;aspect-ratio:4/3;box-shadow:0 24px 50px rgba(0,0,0,.35)}
-.pro-art .main img{width:100%;height:100%;object-fit:cover}
-.pro-art .sub{position:absolute;width:46%;right:-8px;bottom:0;border-radius:18px;overflow:hidden;aspect-ratio:4/3;border:4px solid var(--navy2);box-shadow:0 18px 36px rgba(0,0,0,.35)}
-.pro-art .sub img{width:100%;height:100%;object-fit:cover}
-.pro-art .fc{left:-6px;bottom:20px;max-width:190px}
-
-/* Valeurs */
-.vals{display:grid;grid-template-columns:repeat(2,1fr);gap:12px}
-.val{padding:22px 16px;border-radius:var(--r);background:linear-gradient(180deg,#fff,#FAFDFB);border:1px solid #DDEFE6;text-align:center}
-.val .ic{width:54px;height:54px;border-radius:50%;margin:0 auto 14px;display:flex;align-items:center;justify-content:center;background:var(--mint);color:var(--green2);box-shadow:0 0 0 6px rgba(18,160,110,.06)}
-.val .ic svg{width:24px;height:24px}
-.val h3{font-size:16.5px;margin-bottom:6px}
-.val p{color:var(--muted);font-size:14px;line-height:1.45}
-.val:last-child{grid-column:1/-1}
+/* Confiance */
+.trust{display:grid;gap:12px}
+.tr{display:flex;gap:14px;align-items:flex-start;padding:20px;border-radius:20px;background:linear-gradient(180deg,#fff,#FAFDFB);border:1px solid #DDEFE6}
+.tr .ic{width:46px;height:46px;border-radius:50%;display:flex;align-items:center;justify-content:center;flex:none;background:var(--mint);color:var(--green2);box-shadow:0 0 0 5px rgba(18,160,110,.06)}
+.tr .ic svg{width:22px;height:22px}
+.tr h3{font-size:16px;margin-bottom:3px}
+.tr p{font-size:14.5px;color:var(--muted);line-height:1.45}
+.tr a{color:var(--green2);font-weight:800}
 
 /* Appel final */
-.final{padding:24px 0 84px}
-.final .box{position:relative;border-radius:34px;padding:46px 18px;text-align:center;overflow:hidden;background:radial-gradient(80% 90% at 50% 0%,rgba(242,106,16,.40),rgba(242,106,16,0) 60%),linear-gradient(160deg,var(--navy3),var(--navy2));color:#fff}
+.final{padding:10px 0 80px}
+.final .box{position:relative;border-radius:34px;padding:46px 18px;text-align:center;overflow:hidden;background:radial-gradient(80% 90% at 50% 0%,rgba(242,106,16,.40),rgba(242,106,16,0) 60%),radial-gradient(60% 60% at 0% 100%,rgba(18,160,110,.22),rgba(18,160,110,0) 60%),linear-gradient(160deg,var(--navy3),var(--navy2));color:#fff}
 .final .box:before,.final .box:after{content:"";position:absolute;border-radius:50%;border:1px solid rgba(255,255,255,.08);left:50%;top:50%;transform:translate(-50%,-50%)}
 .final .box:before{width:520px;height:520px}
 .final .box:after{width:760px;height:760px}
@@ -206,11 +221,10 @@ section{position:relative;padding:72px 0}
 .final .sym{width:76px;height:76px;border-radius:22px;margin:0 auto 22px;box-shadow:0 14px 30px rgba(0,0,0,.3)}
 .final h2{font-size:clamp(27px,7.2vw,46px);margin-bottom:14px}
 .final p{color:#C9D4E6;font-size:16.5px}
-.final .btn{max-width:480px;margin:30px auto 0;display:flex;padding:14px 16px;font-size:15px;gap:10px}
-.gp{display:inline-flex;align-items:center;gap:10px;margin-top:18px;padding:9px 16px 9px 12px;border-radius:12px;background:#000;color:#fff;border:1px solid rgba(255,255,255,.25)}
-.gp svg{width:24px;height:24px}
-.gp span{display:block;text-align:left;font-size:10px;font-weight:600;letter-spacing:.04em;line-height:1.2}
-.gp b{display:block;font-size:16px;letter-spacing:0;font-weight:700}
+.final .btn{max-width:460px;margin:28px auto 0;padding:14px 16px;font-size:15px;gap:10px}
+.final .btn small{display:block;font-size:11.5px;font-weight:700;opacity:.9;letter-spacing:.06em;margin-top:2px}
+.final .btn .t{text-align:left}
+.final .gp{margin-top:16px}
 
 /* Pied de page */
 footer{background:var(--navy2);color:#B9C6DB;padding:46px 0 calc(40px + var(--safe));font-size:14px}
@@ -220,50 +234,64 @@ footer{background:var(--navy2);color:#B9C6DB;padding:46px 0 calc(40px + var(--sa
 .f-txt{margin-top:16px;max-width:430px;line-height:1.6}
 .f-app{display:inline-flex;align-items:center;gap:8px;margin-top:16px;padding:7px 12px;border-radius:99px;background:rgba(18,160,110,.14);color:#7FE0BC;font-weight:700;font-size:13px}
 .f-app svg{width:15px;height:15px}
-.f-col h4{margin:0 0 12px;color:#fff;font-size:14px;letter-spacing:.01em}
+.f-col h4{margin:0 0 12px;color:#fff;font-size:14px}
 .f-col a{display:block;padding:6px 0;color:#B9C6DB;transition:color .2s}
 .f-col a:hover{color:#fff}
 .f-bot{margin-top:34px;padding-top:20px;border-top:1px solid rgba(255,255,255,.1);font-size:12.5px;color:#8A99B4;display:grid;gap:6px}
 
-/* Bouton flottant mobile */
-.dock{position:fixed;left:0;right:0;bottom:0;z-index:45;padding:12px 14px calc(10px + var(--safe));background:linear-gradient(180deg,rgba(255,255,255,0),rgba(255,255,255,.96) 32%);transform:translateY(120%);transition:transform .35s var(--ease)}
+/* Bouton fixe mobile */
+.dock{position:fixed;left:0;right:0;bottom:0;z-index:45;padding:12px 14px calc(10px + var(--safe));background:linear-gradient(180deg,rgba(255,255,255,0),rgba(255,255,255,.97) 30%);transform:translateY(120%);transition:transform .35s var(--ease)}
 .dock.on{transform:none}
-.dock .btn{min-height:56px;font-size:15px;max-width:520px;margin:0 auto;display:flex}
+.dock .btn{min-height:56px;font-size:15px;max-width:520px;margin:0 auto}
 .dock .btn svg{width:22px;height:22px}
-body.docked footer{padding-bottom:calc(96px + var(--safe))}
+body.docked footer{padding-bottom:calc(100px + var(--safe))}
 
 @media (prefers-reduced-motion:reduce){
   *,*:before,*:after{animation:none!important;transition:none!important;scroll-behavior:auto!important}
   .rv,.rv-img,.load{opacity:1!important;transform:none!important}
 }
 @media (max-width:599px){
+  .phones{min-height:440px}
+  .phones .phone{width:176px;border-radius:34px;padding:7px}
+  .phones .phone .scr{border-radius:28px}
+  .phones .phone:before{top:13px;width:48px;height:13px}
+  .phones .crd{width:170px;right:0}
+  .phones .lbl{font-size:11px}
   .gal .job:last-child{grid-column:1/-1;aspect-ratio:16/9}
 }
 @media (max-width:359px){
-  .install span{display:none}
-  .fc{font-size:12px;max-width:180px}
+  .hero h1{font-size:29px}
+  .install{padding:0 13px}
+  .fc{font-size:11.5px;max-width:160px}
+  .phone{width:236px}
 }
 @media (min-width:600px){
   .gal{grid-template-columns:repeat(3,1fr);gap:16px}
-  .advs{grid-template-columns:repeat(2,1fr)}
-  .vals{grid-template-columns:repeat(3,1fr)}
-  .val:last-child{grid-column:auto}
+  .trust{grid-template-columns:repeat(2,1fr)}
   .f-top{grid-template-columns:1.4fr 1fr 1fr}
 }
+@media (min-width:760px){
+  .paths{grid-template-columns:1fr 1fr;gap:20px}
+}
 @media (min-width:960px){
-  .menu-b{display:none}
   .nav{display:flex}
   .install{margin-left:8px}
-  .hero{padding:136px 0 90px}
-  .hero .wrap{grid-template-columns:1.02fr .98fr;align-items:center;gap:56px}
-  .comp{max-width:560px}
-  section{padding:100px 0}
+  .hero{padding:80px 16px 0}
+  .panel{border-radius:40px}
+  .panel .grid{grid-template-columns:1.1fr .9fr;align-items:center;gap:40px;padding:72px 48px 0}
+  .hero .phone{width:290px;margin-bottom:-60px}
+  .hero .fc1{left:2%;top:26%}.hero .fc2{right:0;top:58%}
+  .hero-gap{height:90px}
+  section{padding:96px 0}
+  .showcase{grid-template-columns:1fr 1fr;gap:56px}
+  .phones{min-height:600px}
+  .phones .phone{width:250px}
   .gal{grid-template-columns:repeat(5,1fr)}
   .job:hover img{transform:scale(1.06)}
-  .steps{grid-template-columns:repeat(3,1fr);gap:22px}
-  .advs{grid-template-columns:repeat(3,1fr);gap:18px}
-  .pro{grid-template-columns:1.05fr .95fr;align-items:center;padding:60px 56px}
-  .vals{grid-template-columns:repeat(5,1fr)}
+  .steps{grid-template-columns:repeat(3,1fr);gap:18px}
+  .step{flex-direction:column}
+  .trust{grid-template-columns:repeat(5,1fr)}
+  .tr{flex-direction:column}
   .final .box{padding:72px 40px}
   .dock{display:none}
   body.docked footer{padding-bottom:40px}
@@ -276,79 +304,151 @@ body.docked footer{padding-bottom:calc(96px + var(--safe))}
   <div class="wrap">
     <a class="brand" href="#accueil" aria-label="OUVRIO, haut de page"><img src="logo.webp" width="440" height="120" alt="OUVRIO"></a>
     <nav class="nav" aria-label="Navigation principale">
-      <a href="#services">Services</a>
-      <a href="#fonctionnement">Fonctionnement</a>
-      <a href="#avantages">Avantages</a>
-      <a href="#professionnels">Professionnels</a>
+      <a href="#parcours">Clients &amp; pros</a>
+      <a href="#application">L’application</a>
+      <a href="#services">Métiers</a>
+      <a href="#confiance">Pourquoi OUVRIO</a>
     </nav>
-    <a class="install" href="https://play.google.com/store/apps/details?id=com.myouvrio.app" data-play="entete">
+    <a class="install" href="https://play.google.com/store/apps/details?id=com.myouvrio.app" data-play="entete-installer">
       <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M4.4 2.2 13.6 12l-9.2 9.8c-.3-.3-.4-.7-.4-1.2V3.4c0-.5.1-.9.4-1.2Zm10.4 8.6L6.6 2.3l10.6 6.1-2.4 2.4Zm0 2.4 2.4 2.4-10.6 6.1 8.2-8.5Zm3.6-4 3 1.7c.9.5.9 1.8 0 2.3l-3 1.7-2.6-2.7 2.6-3Z"/></svg>
-      <span>Installer</span>
+      Installer
     </a>
-    <button class="menu-b" id="menuB" type="button" aria-label="Ouvrir le menu" aria-expanded="false" aria-controls="menu">
-      <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" aria-hidden="true"><line x1="4" y1="7" x2="20" y2="7"/><line x1="4" y1="12" x2="20" y2="12"/><line x1="4" y1="17" x2="20" y2="17"/></svg>
-    </button>
   </div>
-  <nav class="menu" id="menu" aria-label="Menu mobile">
-    <a href="#services">Services</a>
-    <a href="#fonctionnement">Comment ça marche</a>
-    <a href="#avantages">Avantages</a>
-    <a href="#professionnels">Espace professionnels</a>
-  </nav>
 </header>
 
 <main id="accueil">
 
 <!-- ===================== HÉROS ===================== -->
-<section class="hero">
-  <div class="wrap">
-    <div>
-      <span class="eyebrow load"><b><i></i>Nouveau</b>Disponible sur Google Play</span>
-      <h1 class="load" style="--d:.08s">Tous les services dont vous avez besoin, <em>au même endroit</em>&nbsp;!</h1>
-      <p class="lead load" style="--d:.16s">Plombier, électricien, ménage, coiffure, nounou, chauffeur... Avec OUVRIO, trouvez facilement les professionnels dont vous avez besoin et profitez d’une expérience simple, rapide et pratique.</p>
-      <div class="ctas load" style="--d:.24s" id="heroCtas">
-        <a class="btn b-or" href="https://play.google.com/store/apps/details?id=com.myouvrio.app" data-play="heros">
-          <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M4.4 2.2 13.6 12l-9.2 9.8c-.3-.3-.4-.7-.4-1.2V3.4c0-.5.1-.9.4-1.2Zm10.4 8.6L6.6 2.3l10.6 6.1-2.4 2.4Zm0 2.4 2.4 2.4-10.6 6.1 8.2-8.5Zm3.6-4 3 1.7c.9.5.9 1.8 0 2.3l-3 1.7-2.6-2.7 2.6-3Z"/></svg>
-          TÉLÉCHARGER L’APPLICATION
-        </a>
-        <a class="btn b-ln" href="https://play.google.com/store/apps/details?id=com.myouvrio.app" data-play="heros-secondaire">
-          DÉCOUVRIR OUVRIO
-          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" style="width:20px;height:20px"><line x1="5" y1="12" x2="19" y2="12"/><polyline points="12 5 19 12 12 19"/></svg>
-        </a>
+<section class="hero" style="padding-bottom:0">
+  <div class="panel">
+    <div class="grid">
+      <div>
+        <span class="eyebrow load"><b><i></i>Gratuit</b>Application Android officielle</span>
+        <h1 class="load" style="--d:.06s">Trouvez le bon professionnel, <em>sans chercher partout.</em></h1>
+        <p class="sub load" style="--d:.12s">Plombiers, électriciens, nounous, chauffeurs, coiffeurs… <b>Une seule application pour tous vos besoins.</b></p>
+        <div class="act load" style="--d:.18s" id="heroCtas">
+          <a class="btn b-or" href="https://play.google.com/store/apps/details?id=com.myouvrio.app" data-play="heros-installer">
+            <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M4.4 2.2 13.6 12l-9.2 9.8c-.3-.3-.4-.7-.4-1.2V3.4c0-.5.1-.9.4-1.2Zm10.4 8.6L6.6 2.3l10.6 6.1-2.4 2.4Zm0 2.4 2.4 2.4-10.6 6.1 8.2-8.5Zm3.6-4 3 1.7c.9.5.9 1.8 0 2.3l-3 1.7-2.6-2.7 2.6-3Z"/></svg>
+            INSTALLER GRATUITEMENT
+          </a>
+          <div class="gpw">
+            <a class="gp" href="https://play.google.com/store/apps/details?id=com.myouvrio.app" data-play="heros-badge" aria-label="Disponible sur Google Play">
+              <svg viewBox="0 0 28 30" aria-hidden="true"><path d="M1.2 1.1C.9 1.5.7 2 .7 2.7v24.6c0 .7.2 1.2.5 1.6l.1.1L15 15.2v-.3L1.3 1z" fill="#00D7FE"/><path d="m19.6 19.8-4.6-4.6v-.3l4.6-4.6.1.1 5.4 3.1c1.6.9 1.6 2.3 0 3.2l-5.4 3.1z" fill="#FFC500"/><path d="M19.7 19.7 15 15 1.2 28.9c.5.5 1.4.6 2.3.1l16.2-9.3" fill="#F8323A"/><path d="M19.7 10.3 3.5 1C2.6.5 1.7.6 1.2 1.1L15 15z" fill="#00F076"/></svg>
+              <span>DISPONIBLE SUR<b>Google Play</b></span>
+            </a>
+            <small>Installation en un clic<br>depuis le Play Store</small>
+          </div>
+        </div>
+        <div class="trustline load" style="--d:.24s">
+          <span><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><polyline points="20 6 9 17 4 12"/></svg>Téléchargement gratuit</span>
+          <span><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><polyline points="20 6 9 17 4 12"/></svg>Plus de 25 métiers</span>
+          <span><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><polyline points="20 6 9 17 4 12"/></svg>Assistance WhatsApp</span>
+        </div>
+        <a class="pro-hint load" style="--d:.3s" href="#parcours">Vous êtes professionnel ? Gagnez en visibilité
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><line x1="12" y1="5" x2="12" y2="19"/><polyline points="19 12 12 19 5 12"/></svg></a>
       </div>
-      <div class="chips load" style="--d:.32s">
-        <span><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><polyline points="20 6 9 17 4 12"/></svg>Téléchargement gratuit</span>
-        <span><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><polyline points="20 6 9 17 4 12"/></svg>Application Android</span>
-        <span><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><polyline points="20 6 9 17 4 12"/></svg>Plus de 25 métiers</span>
+      <div class="stage load" style="--d:.18s">
+        <div class="phone"><div class="scr"><img src="visuels/app-accueil.webp" width="600" height="1298" alt="Écran d’accueil de l’application OUVRIO : recherche d’un professionnel, services et boutiques" fetchpriority="high"></div></div>
+        <div class="fc fc1" aria-hidden="true"><span class="ic g"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><circle cx="11" cy="11" r="7"/><line x1="21" y1="21" x2="16.6" y2="16.6"/></svg></span>Recherche par métier et par ville</div>
+        <div class="fc fc2" aria-hidden="true"><span class="ic o"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0 1 18 0z"/><circle cx="12" cy="10" r="3"/></svg></span>Des professionnels près de chez vous</div>
       </div>
     </div>
+  </div>
+  <div class="hero-gap"></div>
+</section>
 
-    <div class="comp load" style="--d:.2s" aria-hidden="true">
-      <span class="deco1"></span><span class="deco2"></span><span class="dots"></span>
-      <div class="mosaic">
-        <div class="col">
-          <div class="ph p"><img src="visuels/h-plomberie.webp" width="384" height="480" alt="" fetchpriority="high"></div>
-          <div class="ph l"><img src="visuels/h-couture.webp" width="500" height="400" alt=""></div>
+<!-- ===================== DEUX PARCOURS ===================== -->
+<section id="parcours" style="padding-top:0">
+  <div class="wrap">
+    <div class="sh c rv">
+      <span class="kick">Pour qui ?</span>
+      <h2>Que vous cherchiez un pro ou que vous en soyez un.</h2>
+      <p>OUVRIO réunit ceux qui ont besoin d’un service et ceux qui le proposent.</p>
+    </div>
+    <div class="paths" data-stagger>
+
+      <article class="path p-cl rv">
+        <div class="pic"><img src="visuels/h-plomberie.webp" width="384" height="480" alt="Un plombier répare une installation" loading="lazy"><span>Je cherche un professionnel</span></div>
+        <div class="bd">
+          <h3>Un besoin ? Trouvez la bonne personne.</h3>
+          <p class="lead">Fini les appels dans tous les sens. Tout se passe dans une seule application.</p>
+          <ul>
+            <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><path d="M22 11.1V12a10 10 0 1 1-5.9-9.1"/><polyline points="22 4 12 14 9 11"/></svg>Trouvez facilement un professionnel</li>
+            <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><path d="M22 11.1V12a10 10 0 1 1-5.9-9.1"/><polyline points="22 4 12 14 9 11"/></svg>Découvrez de nombreuses catégories de services</li>
+            <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><path d="M22 11.1V12a10 10 0 1 1-5.9-9.1"/><polyline points="22 4 12 14 9 11"/></svg>Consultez des profils validés de nounous et de chauffeurs</li>
+            <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><path d="M22 11.1V12a10 10 0 1 1-5.9-9.1"/><polyline points="22 4 12 14 9 11"/></svg>Décrivez votre besoin en quelques mots</li>
+            <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><path d="M22 11.1V12a10 10 0 1 1-5.9-9.1"/><polyline points="22 4 12 14 9 11"/></svg>Une seule application pour plusieurs besoins</li>
+          </ul>
+          <a class="btn b-or" href="https://play.google.com/store/apps/details?id=com.myouvrio.app" data-play="parcours-client">
+            <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M4.4 2.2 13.6 12l-9.2 9.8c-.3-.3-.4-.7-.4-1.2V3.4c0-.5.1-.9.4-1.2Zm10.4 8.6L6.6 2.3l10.6 6.1-2.4 2.4Zm0 2.4 2.4 2.4-10.6 6.1 8.2-8.5Zm3.6-4 3 1.7c.9.5.9 1.8 0 2.3l-3 1.7-2.6-2.7 2.6-3Z"/></svg>
+            INSTALLER ET TROUVER UN PRO
+          </a>
         </div>
-        <div class="col">
-          <div class="ph l"><img src="visuels/h-beaute.webp" width="520" height="416" alt=""></div>
-          <div class="ph p"><img src="visuels/h-electricite.webp" width="384" height="480" alt=""></div>
+      </article>
+
+      <article class="path p-pr rv">
+        <div class="pic"><img src="visuels/pro-mecanicien.webp" width="533" height="400" alt="Un mécanicien souriant devant un véhicule" loading="lazy"><span>Je suis un professionnel</span></div>
+        <div class="bd">
+          <h3>Votre savoir-faire mérite d’être vu.</h3>
+          <p class="lead">Artisan, technicien, coiffeur, chauffeur, nounou… Rejoignez OUVRIO et faites connaître vos services.</p>
+          <ul>
+            <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><path d="M22 11.1V12a10 10 0 1 1-5.9-9.1"/><polyline points="22 4 12 14 9 11"/></svg>Créez votre profil professionnel</li>
+            <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><path d="M22 11.1V12a10 10 0 1 1-5.9-9.1"/><polyline points="22 4 12 14 9 11"/></svg>Présentez vos compétences et vos services</li>
+            <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><path d="M22 11.1V12a10 10 0 1 1-5.9-9.1"/><polyline points="22 4 12 14 9 11"/></svg>Gagnez en visibilité auprès de clients potentiels</li>
+            <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><path d="M22 11.1V12a10 10 0 1 1-5.9-9.1"/><polyline points="22 4 12 14 9 11"/></svg>Recevez des demandes dans votre métier et choisissez celles qui vous intéressent</li>
+            <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><path d="M22 11.1V12a10 10 0 1 1-5.9-9.1"/><polyline points="22 4 12 14 9 11"/></svg>Développez votre activité sur une plateforme dédiée aux services</li>
+          </ul>
+          <a class="btn b-or" href="https://play.google.com/store/apps/details?id=com.myouvrio.app" data-play="parcours-prestataire">
+            <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M4.4 2.2 13.6 12l-9.2 9.8c-.3-.3-.4-.7-.4-1.2V3.4c0-.5.1-.9.4-1.2Zm10.4 8.6L6.6 2.3l10.6 6.1-2.4 2.4Zm0 2.4 2.4 2.4-10.6 6.1 8.2-8.5Zm3.6-4 3 1.7c.9.5.9 1.8 0 2.3l-3 1.7-2.6-2.7 2.6-3Z"/></svg>
+            INSTALLER ET CRÉER MON PROFIL
+          </a>
+          <p class="note">Inscription gratuite depuis l’application. Le nombre de demandes dépend de votre métier et de votre pays.</p>
         </div>
-      </div>
-      <div class="fc fc2"><span class="ic g"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0 1 18 0z"/><circle cx="12" cy="10" r="3"/></svg></span>Des professionnels à proximité</div>
-      <div class="fc fc1"><span class="ic o"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="3" width="7" height="7" rx="1.5"/><rect x="14" y="3" width="7" height="7" rx="1.5"/><rect x="14" y="14" width="7" height="7" rx="1.5"/><rect x="3" y="14" width="7" height="7" rx="1.5"/></svg></span>Des services accessibles facilement</div>
-      <div class="fc fc3"><span class="ic g"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"><path d="M22 11.1V12a10 10 0 1 1-5.9-9.1"/><polyline points="22 4 12 14 9 11"/></svg></span>Une expérience simple et pratique</div>
+      </article>
+
     </div>
   </div>
 </section>
 
-<!-- ===================== SERVICES ===================== -->
+<!-- ===================== APERÇU DE L'APPLICATION ===================== -->
+<section class="app" id="application">
+  <div class="wrap">
+    <div class="showcase">
+      <div class="phones rv-img" aria-hidden="true">
+        <div class="phone p1"><div class="scr"><img src="visuels/app-accueil.webp" width="600" height="1298" alt="" loading="lazy"></div></div>
+        <div class="phone p2"><div class="scr"><img src="visuels/app-prestataire.webp" width="600" height="1247" alt="" loading="lazy"></div></div>
+        <div class="crd"><img src="visuels/app-rejoindre.webp" width="728" height="672" alt="" loading="lazy"></div>
+        <span class="lbl" style="left:max(0px,calc(50% - 215px));top:6%">Accueil</span>
+        <span class="lbl" style="right:max(0px,calc(50% - 215px));top:14%">Espace prestataire</span>
+      </div>
+      <div>
+        <div class="sh rv" style="margin-bottom:22px">
+          <span class="kick g">L’application</span>
+          <h2>Voyez ce qui vous attend après l’installation.</h2>
+          <p>Captures réelles de l’application OUVRIO.</p>
+        </div>
+        <div class="feats" data-stagger>
+          <div class="feat rv"><span class="ic o"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><circle cx="11" cy="11" r="7"/><line x1="21" y1="21" x2="16.6" y2="16.6"/></svg></span><div><h3>Une recherche simple</h3><p>Tapez un métier, choisissez votre ville : l’accueil vous guide tout de suite.</p></div></div>
+          <div class="feat rv"><span class="ic n"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="10"/><line x1="12" y1="8" x2="12" y2="16"/><line x1="8" y1="12" x2="16" y2="12"/></svg></span><div><h3>Un bouton « Demande »</h3><p>Décrivez votre besoin : les professionnels du métier concerné reçoivent votre demande.</p></div></div>
+          <div class="feat rv"><span class="ic g"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M20 21v-2a4 4 0 0 0-4-4H8a4 4 0 0 0-4 4v2"/><circle cx="12" cy="7" r="4"/></svg></span><div><h3>Un espace prestataire</h3><p>Opportunités, missions et crédits : le professionnel gère son activité au même endroit.</p></div></div>
+          <div class="feat rv"><span class="ic o"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M6 2 3 6v14a2 2 0 0 0 2 2h14a2 2 0 0 0 2-2V6l-3-4z"/><line x1="3" y1="6" x2="21" y2="6"/><path d="M16 10a4 4 0 0 1-8 0"/></svg></span><div><h3>Des boutiques partenaires</h3><p>Découvrez aussi des boutiques et leurs produits près de chez vous.</p></div></div>
+        </div>
+        <a class="btn b-or rv" href="https://play.google.com/store/apps/details?id=com.myouvrio.app" data-play="application">
+          <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M4.4 2.2 13.6 12l-9.2 9.8c-.3-.3-.4-.7-.4-1.2V3.4c0-.5.1-.9.4-1.2Zm10.4 8.6L6.6 2.3l10.6 6.1-2.4 2.4Zm0 2.4 2.4 2.4-10.6 6.1 8.2-8.5Zm3.6-4 3 1.7c.9.5.9 1.8 0 2.3l-3 1.7-2.6-2.7 2.6-3Z"/></svg>
+          DÉCOUVRIR OUVRIO SUR GOOGLE PLAY
+        </a>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ===================== MÉTIERS ===================== -->
 <section id="services">
   <div class="wrap">
     <div class="sh rv">
       <span class="kick">Nos métiers</span>
-      <h2>Un professionnel pour chaque besoin</h2>
-      <p>Pour votre maison, votre quotidien ou votre entreprise, découvrez une diversité de professionnels réunis dans une seule application.</p>
+      <h2>Un professionnel pour chaque besoin.</h2>
+      <p>Maison, quotidien, entreprise : des métiers variés réunis dans une seule application.</p>
     </div>
     <div class="gal" data-stagger>
       <figure class="job ill rv-img"><span class="tag">Emploi</span><img src="visuels/nounous.svg" width="400" height="300" alt="" loading="lazy"><figcaption><h3>Nounous</h3><p>Garde d’enfants et aide à la maison</p></figcaption></figure>
@@ -367,151 +467,38 @@ body.docked footer{padding-bottom:calc(96px + var(--safe))}
       <figure class="job rv-img"><img src="visuels/m-informatique.webp" width="444" height="400" alt="Techniciens informatiques" loading="lazy"><figcaption><h3>Informatique</h3><p>Ordinateurs et téléphones</p></figcaption></figure>
       <figure class="job rv-img"><img src="visuels/m-couture.webp" width="800" height="400" alt="Couturière dans son atelier" loading="lazy"><figcaption><h3>Couture</h3><p>Création et retouches</p></figcaption></figure>
     </div>
-    <p class="gal-note rv">Et <b>beaucoup d’autres professionnels</b> à découvrir dans l’application.</p>
+    <p class="gal-note rv">Et <b>de nombreux autres métiers</b> dans l’application.</p>
   </div>
 </section>
 
-<!-- ===================== FONCTIONNEMENT ===================== -->
-<section class="how" id="fonctionnement">
-  <div class="wrap">
-    <div class="sh c rv">
-      <span class="kick">Comment fonctionne OUVRIO ?</span>
-      <h2>Trouver un professionnel n’a jamais été aussi simple.</h2>
-      <p>Trois étapes, quelques minutes, et le bon professionnel est à portée de main.</p>
-    </div>
-    <div class="steps" data-stagger>
-
-      <article class="step rv">
-        <div class="art" aria-hidden="true">
-          <svg viewBox="0 0 240 228" fill="none">
-            <circle cx="186" cy="54" r="30" fill="#F26A10" opacity=".14"/><circle cx="46" cy="150" r="20" fill="#0B2447" opacity=".07"/>
-            <rect x="62" y="22" width="116" height="220" rx="22" fill="#0B2447"/>
-            <rect x="69" y="30" width="102" height="210" rx="16" fill="#fff"/>
-            <rect x="104" y="36" width="32" height="6" rx="3" fill="#E4E9F1"/>
-            <rect x="94" y="62" width="52" height="52" rx="14" fill="#FFF1E6"/>
-            <image href="icone-192.png" x="98" y="66" width="44" height="44"/>
-            <rect x="92" y="124" width="56" height="8" rx="4" fill="#0B2447"/>
-            <rect x="99" y="138" width="42" height="6" rx="3" fill="#C9D4E6"/>
-            <rect x="84" y="158" width="72" height="26" rx="10" fill="#12A06E"/>
-            <path d="M107 167v10m0 0-4-4m4 4 4-4M116 178h17" stroke="#fff" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"/>
-            <rect x="84" y="194" width="72" height="8" rx="4" fill="#EEF2F8"/>
-            <g transform="translate(160 132)"><rect width="66" height="40" rx="12" fill="#fff" stroke="#E4E9F1"/><path d="M14 13l11 7-11 7z" fill="#F26A10"/><rect x="31" y="13" width="26" height="5" rx="2.5" fill="#0B2447"/><rect x="31" y="22" width="18" height="4" rx="2" fill="#C9D4E6"/></g>
-            <g transform="translate(14 64)"><rect width="58" height="34" rx="12" fill="#fff" stroke="#E4E9F1"/><circle cx="17" cy="17" r="8" fill="#E7F7F0"/><path d="m13 17 3 3 5-6" stroke="#12A06E" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/><rect x="29" y="12" width="20" height="4" rx="2" fill="#0B2447"/><rect x="29" y="19" width="14" height="4" rx="2" fill="#C9D4E6"/></g>
-          </svg>
-        </div>
-        <span class="num"><b>1</b>Étape</span>
-        <h3>Téléchargez OUVRIO</h3>
-        <p>Installez gratuitement l’application depuis Google Play et créez votre compte en quelques instants.</p>
-      </article>
-
-      <article class="step rv">
-        <div class="art" aria-hidden="true">
-          <svg viewBox="0 0 240 228" fill="none">
-            <circle cx="40" cy="58" r="26" fill="#0B2447" opacity=".07"/><circle cx="200" cy="168" r="22" fill="#F26A10" opacity=".14"/>
-            <rect x="62" y="22" width="116" height="220" rx="22" fill="#0B2447"/>
-            <rect x="69" y="30" width="102" height="210" rx="16" fill="#fff"/>
-            <rect x="104" y="36" width="32" height="6" rx="3" fill="#E4E9F1"/>
-            <rect x="78" y="54" width="84" height="22" rx="11" fill="#F5F7FB" stroke="#E4E9F1"/>
-            <circle cx="91" cy="65" r="5" stroke="#56617A" stroke-width="2"/><path d="m95 69 4 4" stroke="#56617A" stroke-width="2" stroke-linecap="round"/>
-            <rect x="104" y="62" width="40" height="5" rx="2.5" fill="#0B2447"/>
-            <rect x="78" y="86" width="40" height="40" rx="10" fill="#FFF1E6"/><path d="M90 99h16v7a8 8 0 0 1-16 0z" fill="#F26A10"/><rect x="96" y="93" width="4" height="6" fill="#F26A10"/>
-            <rect x="122" y="86" width="40" height="40" rx="10" fill="#EAF0F8"/><path d="m144 94-8 12h7l-3 10 9-13h-7z" fill="#0B2447"/>
-            <rect x="78" y="130" width="40" height="40" rx="10" fill="#E7F7F0"/><circle cx="98" cy="144" r="6" fill="#12A06E"/><path d="M88 162c2-6 6-8 10-8s8 2 10 8" fill="#12A06E"/>
-            <rect x="122" y="130" width="40" height="40" rx="10" fill="#F5F7FB"/><circle cx="133" cy="150" r="3" fill="#56617A"/><circle cx="142" cy="150" r="3" fill="#56617A"/><circle cx="151" cy="150" r="3" fill="#56617A"/>
-            <rect x="78" y="180" width="84" height="40" rx="12" fill="#fff" stroke="#E4E9F1"/>
-            <rect x="85" y="187" width="26" height="26" rx="8" fill="#C9D4E6"/>
-            <rect x="117" y="191" width="34" height="5" rx="2.5" fill="#0B2447"/><rect x="117" y="200" width="24" height="4" rx="2" fill="#12A06E"/>
-            <g transform="translate(162 54)"><circle cx="24" cy="24" r="24" fill="#fff" stroke="#E4E9F1"/><circle cx="22" cy="22" r="9" stroke="#F26A10" stroke-width="3.5"/><path d="m29 29 7 7" stroke="#F26A10" stroke-width="3.5" stroke-linecap="round"/></g>
-          </svg>
-        </div>
-        <span class="num"><b>2</b>Étape</span>
-        <h3>Trouvez le service recherché</h3>
-        <p>Choisissez parmi de nombreux métiers et indiquez simplement ce dont vous avez besoin.</p>
-      </article>
-
-      <article class="step rv">
-        <div class="art" aria-hidden="true">
-          <svg viewBox="0 0 240 228" fill="none">
-            <circle cx="196" cy="60" r="26" fill="#12A06E" opacity=".14"/><circle cx="44" cy="170" r="22" fill="#0B2447" opacity=".07"/>
-            <rect x="62" y="22" width="116" height="220" rx="22" fill="#0B2447"/>
-            <rect x="69" y="30" width="102" height="210" rx="16" fill="#fff"/>
-            <rect x="104" y="36" width="32" height="6" rx="3" fill="#E4E9F1"/>
-            <circle cx="88" cy="64" r="11" fill="#C9D4E6"/><rect x="104" y="58" width="44" height="5" rx="2.5" fill="#0B2447"/><rect x="104" y="67" width="30" height="4" rx="2" fill="#12A06E"/>
-            <rect x="78" y="84" width="60" height="22" rx="11" fill="#EEF2F8"/><rect x="86" y="93" width="40" height="4" rx="2" fill="#56617A"/>
-            <rect x="102" y="114" width="60" height="22" rx="11" fill="#F26A10"/><rect x="112" y="123" width="40" height="4" rx="2" fill="#fff"/>
-            <rect x="78" y="144" width="52" height="22" rx="11" fill="#EEF2F8"/><rect x="86" y="153" width="32" height="4" rx="2" fill="#56617A"/>
-            <rect x="78" y="186" width="40" height="30" rx="12" fill="#12A06E"/><path d="M92 195c0 6 5 11 11 11l2-3-3-2-2 2c-2-1-4-3-5-5l2-2-2-3z" fill="#fff"/>
-            <rect x="122" y="186" width="40" height="30" rx="12" fill="#0B2447"/><path d="M133 195h18v10h-12l-6 4z" fill="#fff"/>
-            <g transform="translate(168 108)"><rect width="58" height="58" rx="18" fill="#fff" stroke="#E4E9F1"/><path d="M15 31l6 6 5-4 5 4 6-6" stroke="#12A06E" stroke-width="3.4" stroke-linecap="round" stroke-linejoin="round"/><path d="M10 27l9-9 8 5 8-5 9 9" stroke="#0B2447" stroke-width="3.4" stroke-linecap="round" stroke-linejoin="round"/></g>
-            <g transform="translate(12 92)"><rect width="56" height="36" rx="12" fill="#fff" stroke="#E4E9F1"/><circle cx="17" cy="18" r="8" fill="#E7F7F0"/><path d="m13 18 3 3 5-6" stroke="#12A06E" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/><rect x="29" y="13" width="19" height="4" rx="2" fill="#0B2447"/><rect x="29" y="20" width="13" height="4" rx="2" fill="#C9D4E6"/></g>
-          </svg>
-        </div>
-        <span class="num"><b>3</b>Étape</span>
-        <h3>Contactez le professionnel</h3>
-        <p>Échangez avec le professionnel qui vous convient et organisez votre prestation en toute simplicité.</p>
-      </article>
-
-    </div>
-  </div>
-</section>
-
-<!-- ===================== AVANTAGES ===================== -->
-<section id="avantages">
-  <div class="wrap">
-    <div class="sh rv">
-      <span class="kick g">Nos avantages</span>
-      <h2>Pourquoi choisir OUVRIO ?</h2>
-      <p>Une plateforme pensée pour vous simplifier la vie, du premier clic jusqu’à la prestation.</p>
-    </div>
-    <div class="advs" data-stagger>
-      <div class="adv rv"><div class="ic g"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="3" width="7" height="7" rx="1.5"/><rect x="14" y="3" width="7" height="7" rx="1.5"/><rect x="14" y="14" width="7" height="7" rx="1.5"/><rect x="3" y="14" width="7" height="7" rx="1.5"/></svg></div><h3>Plusieurs métiers réunis</h3><p>Artisans, techniciens, beauté, personnel de maison, chauffeurs : tout est réuni sur une seule plateforme.</p></div>
-      <div class="adv rv"><div class="ic o"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><circle cx="11" cy="11" r="7"/><line x1="21" y1="21" x2="16.6" y2="16.6"/></svg></div><h3>Une recherche simplifiée</h3><p>Trouvez rapidement le professionnel adapté à votre besoin, sans perdre de temps à chercher partout.</p></div>
-      <div class="adv rv"><div class="ic n"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M20 21v-2a4 4 0 0 0-4-4H8a4 4 0 0 0-4 4v2"/><circle cx="12" cy="7" r="4"/></svg></div><h3>Des profils de prestataires</h3><p>Chaque professionnel présente son métier et ses services pour vous aider à faire le bon choix.</p></div>
-      <div class="adv rv"><div class="ic g"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M21 11.5a8.4 8.4 0 0 1-9 8.4 8.5 8.5 0 0 1-3.8-.9L3 21l1.9-5.2A8.4 8.4 0 0 1 12 3a8.4 8.4 0 0 1 9 8.5z"/></svg></div><h3>Une mise en relation pratique</h3><p>Entrez en contact avec le bon professionnel directement depuis l’application.</p></div>
-      <div class="adv rv"><div class="ic o"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><rect x="6" y="2" width="12" height="20" rx="3"/><line x1="11" y1="18" x2="13" y2="18"/></svg></div><h3>Pensée pour les utilisateurs</h3><p>Une interface claire et agréable, conçue pour être utilisée facilement depuis votre téléphone.</p></div>
-      <div class="adv rv"><div class="ic n"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M3 9l9-7 9 7v11a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2z"/><polyline points="9 22 9 12 15 12 15 22"/></svg></div><h3>Un quotidien facilité</h3><p>Pour la maison, la famille ou le travail, OUVRIO vous accompagne dans vos besoins de tous les jours.</p></div>
-    </div>
-  </div>
-</section>
-
-<!-- ===================== PROFESSIONNELS ===================== -->
-<section id="professionnels" style="padding-top:0">
-  <div class="wrap">
-    <div class="pro rv">
-      <div>
-        <span class="kick">Espace professionnels</span>
-        <h2>Vous êtes un professionnel ? Faites connaître vos services avec OUVRIO.</h2>
-        <p class="t">Vous êtes plombier, chauffeur, nounou, coiffeur, électricien ou exercez un autre métier ? Rejoignez OUVRIO et donnez davantage de visibilité à vos services.</p>
-        <ul aria-label="Exemples de métiers">
-          <li>Plombiers</li><li>Électriciens</li><li>Chauffeurs</li><li>Nounous</li><li>Coiffeurs</li><li>Mécaniciens</li><li>Et bien d’autres</li>
-        </ul>
-        <a class="btn b-or" href="https://play.google.com/store/apps/details?id=com.myouvrio.app" data-play="professionnels">
-          <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M4.4 2.2 13.6 12l-9.2 9.8c-.3-.3-.4-.7-.4-1.2V3.4c0-.5.1-.9.4-1.2Zm10.4 8.6L6.6 2.3l10.6 6.1-2.4 2.4Zm0 2.4 2.4 2.4-10.6 6.1 8.2-8.5Zm3.6-4 3 1.7c.9.5.9 1.8 0 2.3l-3 1.7-2.6-2.7 2.6-3Z"/></svg>
-          TÉLÉCHARGER OUVRIO
-        </a>
-      </div>
-      <div class="pro-art rv-img" aria-hidden="true">
-        <div class="main"><img src="visuels/pro-mecanicien.webp" width="533" height="400" alt="" loading="lazy"></div>
-        <div class="sub"><img src="visuels/pro-echange.webp" width="520" height="390" alt="" loading="lazy"></div>
-        <div class="fc"><span class="ic g"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><polyline points="23 6 13.5 15.5 8.5 10.5 1 18"/><polyline points="17 6 23 6 23 12"/></svg></span>Plus de visibilité pour votre activité</div>
-      </div>
-    </div>
-  </div>
-</section>
-
-<!-- ===================== VALEURS / CONFIANCE ===================== -->
+<!-- ===================== ÉTAPES ===================== -->
 <section style="padding-top:0">
   <div class="wrap">
     <div class="sh c rv">
-      <span class="kick g">Nos valeurs</span>
-      <h2>OUVRIO, une nouvelle façon de trouver les bons professionnels.</h2>
+      <span class="kick">Simple et rapide</span>
+      <h2>3 étapes, c’est tout.</h2>
     </div>
-    <div class="vals" data-stagger>
-      <div class="val rv"><div class="ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M22 11.1V12a10 10 0 1 1-5.9-9.1"/><polyline points="22 4 12 14 9 11"/></svg></div><h3>Simplicité</h3><p>Une application claire, facile à prendre en main.</p></div>
-      <div class="val rv"><div class="ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><rect x="6" y="2" width="12" height="20" rx="3"/><line x1="11" y1="18" x2="13" y2="18"/></svg></div><h3>Accessibilité</h3><p>Gratuite à télécharger, disponible sur Android.</p></div>
-      <div class="val rv"><div class="ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="3" width="7" height="7" rx="1.5"/><rect x="14" y="3" width="7" height="7" rx="1.5"/><rect x="14" y="14" width="7" height="7" rx="1.5"/><rect x="3" y="14" width="7" height="7" rx="1.5"/></svg></div><h3>Diversité des services</h3><p>De nombreux métiers réunis au même endroit.</p></div>
-      <div class="val rv"><div class="ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0 1 18 0z"/><circle cx="12" cy="10" r="3"/></svg></div><h3>Proximité</h3><p>Des professionnels de votre ville et de votre pays.</p></div>
-      <div class="val rv"><div class="ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M9 18h6M10 22h4M12 2a7 7 0 0 0-4 12.7c.6.5 1 1.3 1 2.1V17h6v-.2c0-.8.4-1.6 1-2.1A7 7 0 0 0 12 2z"/></svg></div><h3>Innovation</h3><p>Une nouvelle manière de trouver les services du quotidien.</p></div>
+    <div class="steps" data-stagger>
+      <div class="step rv"><span class="n">1</span><div><h3>Installez OUVRIO</h3><p>Gratuitement, depuis Google Play.</p></div></div>
+      <div class="step rv"><span class="n">2</span><div><h3>Dites ce qu’il vous faut</h3><p>Choisissez le métier et décrivez votre besoin.</p></div></div>
+      <div class="step rv"><span class="n">3</span><div><h3>Échangez avec le pro</h3><p>Le professionnel intéressé vous contacte.</p></div></div>
+    </div>
+  </div>
+</section>
+
+<!-- ===================== CONFIANCE ===================== -->
+<section id="confiance" style="padding-top:0">
+  <div class="wrap">
+    <div class="sh c rv">
+      <span class="kick g">Pourquoi OUVRIO</span>
+      <h2>Une application pensée pour vous faciliter la vie.</h2>
+    </div>
+    <div class="trust" data-stagger>
+      <div class="tr rv"><span class="ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M14.7 6.3a1 1 0 0 0 0 1.4l1.6 1.6a1 1 0 0 0 1.4 0l3.8-3.8a6 6 0 0 1-7.9 7.9l-6.9 6.9a2.1 2.1 0 0 1-3-3l6.9-6.9a6 6 0 0 1 7.9-7.9l-3.8 3.8z"/></svg></span><div><h3>Dédiée aux services</h3><p>Une plateforme pensée uniquement pour les services du quotidien.</p></div></div>
+      <div class="tr rv"><span class="ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="3" width="7" height="7" rx="1.5"/><rect x="14" y="3" width="7" height="7" rx="1.5"/><rect x="14" y="14" width="7" height="7" rx="1.5"/><rect x="3" y="14" width="7" height="7" rx="1.5"/></svg></span><div><h3>Plusieurs métiers</h3><p>Artisans, beauté, technique, personnel de maison, chauffeurs.</p></div></div>
+      <div class="tr rv"><span class="ic"><svg viewBox="0 0 24 24" fill="currentColor"><path d="M4.4 2.2 13.6 12l-9.2 9.8c-.3-.3-.4-.7-.4-1.2V3.4c0-.5.1-.9.4-1.2Zm10.4 8.6L6.6 2.3l10.6 6.1-2.4 2.4Zm0 2.4 2.4 2.4-10.6 6.1 8.2-8.5Zm3.6-4 3 1.7c.9.5.9 1.8 0 2.3l-3 1.7-2.6-2.7 2.6-3Z"/></svg></span><div><h3>Sur Google Play</h3><p>Une application officielle, installée depuis le Play Store.</p></div></div>
+      <div class="tr rv"><span class="ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><rect x="6" y="2" width="12" height="20" rx="3"/><line x1="11" y1="18" x2="13" y2="18"/></svg></span><div><h3>Simple et pratique</h3><p>Une interface claire, faite pour le téléphone.</p></div></div>
+      <div class="tr rv"><span class="ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M21 11.5a8.4 8.4 0 0 1-9 8.4 8.5 8.5 0 0 1-3.8-.9L3 21l1.9-5.2A8.4 8.4 0 0 1 12 3a8.4 8.4 0 0 1 9 8.5z"/></svg></span><div><h3>Assistance accessible</h3><p>Une équipe joignable sur <a href="https://wa.me/2250556032123">WhatsApp</a>.</p></div></div>
     </div>
   </div>
 </section>
@@ -523,13 +510,13 @@ body.docked footer{padding-bottom:calc(96px + var(--safe))}
       <div class="fin">
         <img class="sym" src="icone-192.png" width="192" height="192" alt="" loading="lazy">
         <h2>Votre prochain professionnel est peut-être déjà sur OUVRIO.</h2>
-        <p>Téléchargez gratuitement l’application et découvrez une nouvelle manière de trouver les services dont vous avez besoin.</p>
-        <a class="btn b-or" href="https://play.google.com/store/apps/details?id=com.myouvrio.app" data-play="final">
+        <p>Installez l’application gratuitement. Clients et professionnels, tout commence ici.</p>
+        <a class="btn b-or" href="https://play.google.com/store/apps/details?id=com.myouvrio.app" data-play="final-installer">
           <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M4.4 2.2 13.6 12l-9.2 9.8c-.3-.3-.4-.7-.4-1.2V3.4c0-.5.1-.9.4-1.2Zm10.4 8.6L6.6 2.3l10.6 6.1-2.4 2.4Zm0 2.4 2.4 2.4-10.6 6.1 8.2-8.5Zm3.6-4 3 1.7c.9.5.9 1.8 0 2.3l-3 1.7-2.6-2.7 2.6-3Z"/></svg>
           <span class="t">TÉLÉCHARGER GRATUITEMENT<small>SUR GOOGLE PLAY</small></span>
         </a>
-        <a class="gp" href="https://play.google.com/store/apps/details?id=com.myouvrio.app" data-play="badge" aria-label="Disponible sur Google Play">
-          <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4.4 2.2 13.6 12l-9.2 9.8c-.3-.3-.4-.7-.4-1.2V3.4c0-.5.1-.9.4-1.2Z" fill="#00D7FE"/><path d="m14.8 10.8-8.2-8.5 10.6 6.1z" fill="#00F076"/><path d="m14.8 13.2 2.4 2.4-10.6 6.1z" fill="#F8323A"/><path d="m18.4 9.2 3 1.7c.9.5.9 1.8 0 2.3l-3 1.7-2.6-2.7z" fill="#FFC500"/></svg>
+        <a class="gp" href="https://play.google.com/store/apps/details?id=com.myouvrio.app" data-play="final-badge" aria-label="Disponible sur Google Play">
+          <svg viewBox="0 0 28 30" aria-hidden="true"><path d="M1.2 1.1C.9 1.5.7 2 .7 2.7v24.6c0 .7.2 1.2.5 1.6l.1.1L15 15.2v-.3L1.3 1z" fill="#00D7FE"/><path d="m19.6 19.8-4.6-4.6v-.3l4.6-4.6.1.1 5.4 3.1c1.6.9 1.6 2.3 0 3.2l-5.4 3.1z" fill="#FFC500"/><path d="M19.7 19.7 15 15 1.2 28.9c.5.5 1.4.6 2.3.1l16.2-9.3" fill="#F8323A"/><path d="M19.7 10.3 3.5 1C2.6.5 1.7.6 1.2 1.1L15 15z" fill="#00F076"/></svg>
           <span>DISPONIBLE SUR<b>Google Play</b></span>
         </a>
       </div>
@@ -568,41 +555,76 @@ body.docked footer{padding-bottom:calc(96px + var(--safe))}
 </footer>
 
 <div class="dock" id="dock">
-  <a class="btn b-or" href="https://play.google.com/store/apps/details?id=com.myouvrio.app" data-play="flottant" tabindex="-1">
+  <a class="btn b-or" href="https://play.google.com/store/apps/details?id=com.myouvrio.app" data-play="bouton-fixe" tabindex="-1">
     <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M4.4 2.2 13.6 12l-9.2 9.8c-.3-.3-.4-.7-.4-1.2V3.4c0-.5.1-.9.4-1.2Zm10.4 8.6L6.6 2.3l10.6 6.1-2.4 2.4Zm0 2.4 2.4 2.4-10.6 6.1 8.2-8.5Zm3.6-4 3 1.7c.9.5.9 1.8 0 2.3l-3 1.7-2.6-2.7 2.6-3Z"/></svg>
-    TÉLÉCHARGER GRATUITEMENT
+    INSTALLER GRATUITEMENT
   </a>
 </div>
 
 <script>
+/* =====================================================================
+   Suivi et paramètres publicitaires
+   - Les paramètres UTM de l'annonce (utm_source, utm_medium, utm_campaign,
+     utm_content, utm_term) sont transmis à Google Play via « referrer » :
+     ils apparaissent dans Play Console (rapports d'acquisition).
+   - Chaque clic vers Google Play est envoyé à window.dataLayer (événement
+     « clic_google_play ») et, s'ils sont installés, à Meta Pixel et Google.
+   - ATTENTION : un clic vers Google Play n'est PAS une installation.
+     Les installations se mesurent dans Play Console (ou via un SDK).
+   - META_PIXEL_ID : laisser vide tant que la politique de confidentialité
+     ne mentionne pas Meta. Renseigner l'identifiant pour activer le pixel.
+   ===================================================================== */
+var META_PIXEL_ID = '';
+(function () {
+  var PLAY = 'https://play.google.com/store/apps/details?id=com.myouvrio.app';
+  var KEYS = ['utm_source', 'utm_medium', 'utm_campaign', 'utm_content', 'utm_term'];
+  var utm = {}, parts = [];
+  try {
+    var q = new URLSearchParams(location.search);
+    KEYS.forEach(function (k) { var v = q.get(k); if (v) { v = v.slice(0, 100); utm[k] = v; parts.push(k + '=' + encodeURIComponent(v)); } });
+  } catch (e) {}
+  var links = document.querySelectorAll('a[data-play]');
+  if (parts.length) {
+    var url = PLAY + '&referrer=' + encodeURIComponent(parts.join('&'));
+    links.forEach(function (a) { a.href = url; });
+  }
+
+  if (META_PIXEL_ID) {
+    !function(f,b,e,v,n,t,s){if(f.fbq)return;n=f.fbq=function(){n.callMethod?n.callMethod.apply(n,arguments):n.queue.push(arguments)};if(!f._fbq)f._fbq=n;n.push=n;n.loaded=!0;n.version='2.0';n.queue=[];t=b.createElement(e);t.async=!0;t.src=v;s=b.getElementsByTagName(e)[0];s.parentNode.insertBefore(t,s)}(window,document,'script','https://connect.facebook.net/en_US/fbevents.js');
+    fbq('init', META_PIXEL_ID); fbq('track', 'PageView');
+  }
+
+  window.dataLayer = window.dataLayer || [];
+  links.forEach(function (a) {
+    a.addEventListener('click', function () {
+      var pos = a.getAttribute('data-play');
+      var data = { event: 'clic_google_play', position: pos };
+      for (var k in utm) data[k] = utm[k];
+      window.dataLayer.push(data);
+      try { if (window.fbq) fbq('trackCustom', 'ClicGooglePlay', { position: pos }); } catch (e) {}
+      try { if (window.gtag) gtag('event', 'clic_google_play', { position: pos, transport_type: 'beacon' }); } catch (e) {}
+    });
+  });
+})();
+
+/* =====================================================================
+   Interface : en-tête, bouton fixe, animations au défilement
+   ===================================================================== */
 (function () {
   var top = document.getElementById('top'), dock = document.getElementById('dock'), dockA = dock.querySelector('a');
-  var hero = document.getElementById('heroCtas'), fin = document.getElementById('telecharger');
-  var menuB = document.getElementById('menuB'), menu = document.getElementById('menu');
-
-  // Menu mobile
-  function closeMenu() { menu.classList.remove('on'); menuB.setAttribute('aria-expanded', 'false'); }
-  menuB.addEventListener('click', function () { var on = !menu.classList.contains('on'); menu.classList.toggle('on', on); menuB.setAttribute('aria-expanded', on ? 'true' : 'false'); });
-  menu.addEventListener('click', function (e) { if (e.target.tagName === 'A') closeMenu(); });
-  document.addEventListener('keydown', function (e) { if (e.key === 'Escape') closeMenu(); });
-  document.addEventListener('click', function (e) { if (!menu.contains(e.target) && !menuB.contains(e.target)) closeMenu(); });
-
-  // En-tête et bouton flottant : visible après les boutons du héros, masqué quand l'appel final est à l'écran
+  var hero = document.getElementById('heroCtas');
   var ticking = false;
   function update() {
     ticking = false;
     top.classList.toggle('s', window.scrollY > 6);
-    var past = hero.getBoundingClientRect().bottom < 0;
-    var nearEnd = fin.getBoundingClientRect().top < window.innerHeight * 0.85;
-    var on = past && !nearEnd;
+    var on = hero.getBoundingClientRect().bottom < 0;
     dock.classList.toggle('on', on);
     dockA.tabIndex = on ? 0 : -1;
-    document.body.classList.toggle('docked', past);
+    document.body.classList.toggle('docked', on);
   }
   window.addEventListener('scroll', function () { if (!ticking) { ticking = true; requestAnimationFrame(update); } }, { passive: true });
   window.addEventListener('resize', update); update();
 
-  // Révélation au défilement, en cascade dans les grilles
   document.querySelectorAll('[data-stagger]').forEach(function (g) {
     Array.prototype.forEach.call(g.children, function (el, i) { el.style.setProperty('--d', (i % 5) * 0.08 + 's'); });
   });
