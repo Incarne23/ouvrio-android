@@ -636,5 +636,76 @@ var META_PIXEL_ID = '';
   els.forEach(function (el) { io.observe(el); });
 })();
 </script>
+<script>
+/* =====================================================================
+   Redirection automatique vers Google Play — première arrivée uniquement
+   - Environ 1 seconde après l'affichage, le visiteur est envoyé vers la fiche
+     Google Play (avec les paramètres UTM déjà ajoutés aux boutons).
+   - location.assign() crée une entrée d'historique : « Retour » ramène ici.
+   - Au retour, au rechargement ou à une nouvelle visite dans le même onglet,
+     AUCUNE nouvelle redirection : trois garde-fous indépendants
+     (type de navigation, marque dans l'historique, sessionStorage).
+   - Si le Pixel Meta est activé, la redirection attend son chargement
+     (2,5 s au plus) pour que le PageView parte avant de quitter la page.
+   - Pas de redirection sur iPhone/iPad (Google Play n'y existe pas), ni avec
+     ?noredirect=1 dans l'adresse (tests, partage interne).
+   - Les boutons de la page restent le moyen manuel d'ouvrir Google Play.
+   ===================================================================== */
+(function () {
+  var KEY = 'ouvrio_redirection_play';
+  var DELAY = 1000, MAX_WAIT = 2500;
+  var timer = null, start = Date.now();
+
+  function alreadyDone() {
+    try { if (history.state && history.state.ouvrioRedirige) return true; } catch (e) {}
+    try { if (sessionStorage.getItem(KEY)) return true; } catch (e) {}
+    return false;
+  }
+  function navigationType() {
+    try {
+      var n = performance.getEntriesByType && performance.getEntriesByType('navigation')[0];
+      if (n && n.type) return n.type;
+      if (performance.navigation) return ['navigate', 'reload', 'back_forward'][performance.navigation.type] || 'navigate';
+    } catch (e) {}
+    return 'navigate';
+  }
+  function mark() {
+    try { sessionStorage.setItem(KEY, String(Date.now())); } catch (e) {}
+    try { var s = history.state && typeof history.state === 'object' ? history.state : {}; var c = {}; for (var k in s) c[k] = s[k]; c.ouvrioRedirige = true; history.replaceState(c, ''); } catch (e) {}
+  }
+  function cancel() { if (timer) { clearTimeout(timer); timer = null; } }
+
+  var ua = navigator.userAgent || '';
+  var ios = /iPhone|iPad|iPod/i.test(ua) || (/Macintosh/.test(ua) && navigator.maxTouchPoints > 1);
+  if (ios || /[?&]noredirect=1(&|$)/.test(location.search)) return;
+  var type = navigationType();
+  if (type === 'back_forward' || type === 'reload' || alreadyDone()) { mark(); return; }
+
+  // Un clic manuel sur un bouton Google Play remplace la redirection automatique.
+  document.querySelectorAll('a[data-play]').forEach(function (a) {
+    a.addEventListener('click', function () { cancel(); mark(); });
+  });
+  // Page restaurée depuis le cache du navigateur (bouton Retour) : jamais de redirection.
+  window.addEventListener('pageshow', function (e) { if (e.persisted) { cancel(); mark(); } });
+  window.addEventListener('pagehide', cancel);
+
+  function pixelReady() {
+    if (typeof META_PIXEL_ID === 'undefined' || !META_PIXEL_ID) return true;   // Pixel non activé
+    return !!(window.fbq && typeof window.fbq.callMethod === 'function');      // script Meta chargé
+  }
+  function go() {
+    timer = null;
+    if (alreadyDone()) return;
+    if (document.visibilityState && document.visibilityState !== 'visible') return; // onglet en arrière-plan
+    if (!pixelReady() && Date.now() - start < MAX_WAIT) { timer = setTimeout(go, 150); return; }
+    var link = document.querySelector('a[data-play]');
+    var url = link ? link.href : 'https://play.google.com/store/apps/details?id=com.myouvrio.app';
+    mark();
+    try { window.dataLayer = window.dataLayer || []; window.dataLayer.push({ event: 'redirection_auto_google_play' }); } catch (e) {}
+    location.assign(url);
+  }
+  timer = setTimeout(go, DELAY);
+})();
+</script>
 </body>
 </html>
